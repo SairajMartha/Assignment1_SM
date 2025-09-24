@@ -261,7 +261,7 @@ class Program
                     SimulateTimePassage(pet);
                     break;
                 case "6":
-                    Console.WriteLine("\nThanks for playing — goodbye!");
+                    Console.WriteLine("\nThanks for playing — have a good day!");
                     return;
                 default:
                     Console.WriteLine("Invalid choice. Please pick a number from the menu.");
